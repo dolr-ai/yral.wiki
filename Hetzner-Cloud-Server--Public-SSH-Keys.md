@@ -5,5 +5,5 @@ ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQCfknevgb+805mjUliPsHJxbKdCePkUSkhSefgiC6uZ
 ```
 ## Tushar Saxena (@tushar-saxena-yral)
 ```
-ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIHkKwpJ4KFwKfYQM3WsMyCo2s020FZgk2J27TeJB+5Av tusharyral@stacyweiss
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIRZB6wnhwQPCwIQMgkG/dlGTC1UTiiLRJSG7YzzN9B1 tushar@gobazzinga.io
 ```
