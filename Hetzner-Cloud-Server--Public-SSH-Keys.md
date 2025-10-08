@@ -3,10 +3,6 @@
 ```sh
 ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQCfknevgb+805mjUliPsHJxbKdCePkUSkhSefgiC6uZjOltQCYo4G8H0il5l53+HNPYptqKTtKResEUBwsK7zOdfItnU9Gyp8Zqzs/GfY4ICyYGfXrgIDk/J41wkSG/0LBmnICu7gM9STETbjKZF7yLwtKlhnJyLHzAtCuH2QKNI2gV4psfsIruT4ZbYPEX0Yn1L63AoxYuOJ+ligqWvkxy91/NJE1qt2Mt9HtWnTp0nsFHfbiomGaqwEKNy+tFWiVJucLHgJ9KoYOUApI2MYn/vZVtbuU4uWz0yQfuFJwNVwDyPu14RrcbZqM8Uwg+x3YnY+sgv4671ajb1mgxh41L2SXYa1pg0wqbq1ah0BtP4aJD3rckaCSmtlfQUs2SY2+eCyLK29WtwALld+XCkFt5VtD94K2ujoOJ1SoAjCCSOYv5XLAbMcZnoa5nX9DO2UQMACRo6XbRO/DnqTCHleC6Kh735ZJNOihN3NOVYIT3nxvHPAOL6Huv+vSlDXUSAd5nMDbHj8WAC1/08LWLqcrLSiDGi4No6DAcl40cH6nF902u0khx8z9IPWBi/p5Ra2xznJG65emXJnThc3Pj29C2FQsWIlaaCOWtGoxSinic+Azp1EJBUIk0sxEsX2xW3wJboYC2MnLBYlVAy07+c6EMCrwEjexBkwJSYEIaqFOt+w== joel@gobazzinga.io
 ```
-## Tushar Saxena (@tushar-saxena-yral)
-```
-ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIRZB6wnhwQPCwIQMgkG/dlGTC1UTiiLRJSG7YzzN9B1 tushar@gobazzinga.io
-```
 
 ## Sagar Sarkale (@sagar-sarkale-yral)
 ```
@@ -15,5 +11,5 @@ ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQCsEVnZClB5rwdCM4K72OpNkOZeTCvxOtqxFkbLp/on
 
 ## Komal Sai (@komal-sai-yral)
 ```
-ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIA34LE4z+S/0ZKZHG6/4DG1vaNEEw5n6+FM48Mh8Q3dq hetzner-bare-metal
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIA34LE4z+S/0ZKZHG6/4DG1vaNEEw5n6+FM48Mh8Q3dq komal@gobazzinga.io
 ```
