@@ -12,7 +12,7 @@ ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQCfknevgb+805mjUliPsHJxbKdCePkUSkhSefgiC6uZ
 
 ## Komal Sai (@komal-sai-yral)
 ```
-ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIA34LE4z+S/0ZKZHG6/4DG1vaNEEw5n6+FM48Mh8Q3dq komal@gobazzinga.io
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIkevWNedCR2iakGusurOEx/ehPhmflLEhCnwPdahrtn komal@gobazzinga.io
 ```
 
 ## Sagar Sarkale (@sagar-sarkale-yral)
