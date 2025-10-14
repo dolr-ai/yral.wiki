@@ -1,9 +1,3 @@
-## Ravi Sawlani (ravi@gobazzinga.io)
-
-```
-ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIF1ugc8F2HoW2SGAn35Eoo3bt8KjGgfTn8fIczXM40o2 ravi@gobazzinga.io
-```
-
 ## Jay (jay@gobazzinga.io)
 
 ```sh
@@ -21,8 +15,8 @@ ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQCfknevgb+805mjUliPsHJxbKdCePkUSkhSefgiC6uZ
 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIkevWNedCR2iakGusurOEx/ehPhmflLEhCnwPdahrtn komal@gobazzinga.io
 ```
 
-## Sagar Sarkale (@sagar-sarkale-yral)
-```
-ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQCsEVnZClB5rwdCM4K72OpNkOZeTCvxOtqxFkbLp/onANwpsGAtpBCBD0Xm03UceFp49w6dHLaADuO6KSXiFTb4waX4TuMiD0iToxHKxhKNRzyIfSZtD8DYb4OM/EbwsbvWe2cpOQj3CvK2ISNMTeP6i0MN/L7+eDb7/AkvBWUvwCAo0pzAVovgj81puYnSEAUkmorpG6SnEwfaKdJUM1ptn01c8LEp6TR4BNG3mdwiusCVS6Q0iHNjD/dHQv0Oe59i/38q8SaL79fYPw7xqtgxQUdXmeE4AY1kUto7eCOK3dr/f8J+FVCDeWlHM8NbfYNdxRnCHIz5x+zfVHyqVqJPN6WkVpeNAtun4ncFPsdw2cGtsLgNu8nl0QGMQSBAn4jF3OIPTzKbd0AyZqffYLw0/yZ/aA9ehndSQWhbFsZSqbfmCfTq+cKbjL1OcxuY3Ur2MOTrCUJgLY198tPDJ+nmfhHBj4J3Ogn/Rp4cO0ggC0QrtEXDUNS9rt5DzvprYY1TB5OdHe7d0/k1UL8sgx3jXwWhRhMGXPjMB+beHLpNP64dsmJKc5ISEt7qzMDyb01cAk7bZDN4bucWzWJ9w6DNhBUq4zVM4RGyQH65OJ+8Qg8YdcRizXrUTOiq0HMF9PdT6zcDsrWdjw5s5gUHVmudBouygNifsYVvQz9G5OJWXw== sagar@gobazzinga.io
-```
+## Ravi Sawlani (ravi@gobazzinga.io)
 
+```
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIF1ugc8F2HoW2SGAn35Eoo3bt8KjGgfTn8fIczXM40o2 ravi@gobazzinga.io
+```
