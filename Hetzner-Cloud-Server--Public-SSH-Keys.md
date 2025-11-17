@@ -20,3 +20,9 @@ ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIkevWNedCR2iakGusurOEx/ehPhmflLEhCnwPdahrtn
 ```
 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIF1ugc8F2HoW2SGAn35Eoo3bt8KjGgfTn8fIczXM40o2 ravi@gobazzinga.io
 ```
+
+## Kevin Antony (kevin@gobazzinga.io)
+
+```
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDeh+bxWavxerRDziQ2vFFw7isP3lC408Y1z4CbK1Thz kevin@gobazzinga.io
+```
