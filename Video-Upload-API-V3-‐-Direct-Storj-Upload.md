@@ -229,3 +229,103 @@ After calling `/update_metadata_v2`, the following happens asynchronously:
 | Storage | CF Streams → Storj | Direct to Storj |
 | Webhooks | Required | Not needed |
 | Cost | CF Streams + Storj | Storj only |
+
+---
+
+## Video Playback & Consumption
+
+### Getting Video URLs
+
+Videos uploaded via V3 are stored on Storj and can be accessed directly via Storj LinkShare CDN URLs.
+
+**Video URL Format**:
+```
+https://link.storjshare.io/raw/{access_grant}/{bucket}/{publisher_user_id}/{video_id}.mp4
+```
+
+**SFW Videos**:
+```
+https://link.storjshare.io/raw/jx6vm3ebgb4gt3gfkmcrw62bl7rq/yral-videos/{publisher_user_id}/{video_id}.mp4
+```
+
+**NSFW Videos**:
+```
+https://link.storjshare.io/raw/jwait7tp3civp6cbaot4zzjbheqq/yral-nsfw-videos/{publisher_user_id}/{video_id}.mp4
+```
+
+**Parameters**:
+- `publisher_user_id`: The IC principal of the video publisher
+- `video_id`: The 32-char hex video ID returned from `/get_upload_url_v3`
+
+**Example URLs**:
+```
+# SFW Video
+https://link.storjshare.io/raw/jx6vm3ebgb4gt3gfkmcrw62bl7rq/yral-videos/7lb6r-7touy-3rnnc-tihkp-aq33u-kfvwl-hb7ir-ugaie-ngani-xlxdp-6qe/495873ac7b174011b3f9dffaec9c24ef.mp4
+
+# NSFW Video
+https://link.storjshare.io/raw/jwait7tp3civp6cbaot4zzjbheqq/yral-nsfw-videos/7lb6r-7touy-3rnnc-tihkp-aq33u-kfvwl-hb7ir-ugaie-ngani-xlxdp-6qe/495873ac7b174011b3f9dffaec9c24ef.mp4
+```
+
+### Playing Videos
+
+**Direct Playback (SFW)**:
+```html
+<video controls>
+  <source src="https://link.storjshare.io/raw/jx6vm3ebgb4gt3gfkmcrw62bl7rq/yral-videos/7lb6r-7touy-3rnnc-tihkp-aq33u-kfvwl-hb7ir-ugaie-ngani-xlxdp-6qe/495873ac7b174011b3f9dffaec9c24ef.mp4" type="video/mp4">
+</video>
+```
+
+**JavaScript**:
+```javascript
+// Build video URL based on NSFW status
+const STORJ_SFW_BASE = "https://link.storjshare.io/raw/jx6vm3ebgb4gt3gfkmcrw62bl7rq/yral-videos";
+const STORJ_NSFW_BASE = "https://link.storjshare.io/raw/jwait7tp3civp6cbaot4zzjbheqq/yral-nsfw-videos";
+
+const baseUrl = isNsfw ? STORJ_NSFW_BASE : STORJ_SFW_BASE;
+const videoUrl = `${baseUrl}/${publisherUserId}/${videoId}.mp4`;
+
+const videoElement = document.createElement('video');
+videoElement.src = videoUrl;
+videoElement.controls = true;
+document.body.appendChild(videoElement);
+```
+
+**cURL Download**:
+```bash
+# Download SFW video
+curl "https://link.storjshare.io/raw/jx6vm3ebgb4gt3gfkmcrw62bl7rq/yral-videos/7lb6r-7touy-3rnnc-tihkp-aq33u-kfvwl-hb7ir-ugaie-ngani-xlxdp-6qe/495873ac7b174011b3f9dffaec9c24ef.mp4" \
+  -o video.mp4
+```
+
+### Video Storage Buckets
+
+Videos are stored in different Storj buckets based on NSFW status:
+
+- **SFW Videos**: `yral-videos` bucket
+- **NSFW Videos**: `yral-nsfw-videos` bucket
+
+**Storj Path Format**:
+```
+sj://{bucket}/{publisher_user_id}/{video_id}.mp4
+```
+
+**Examples**:
+```
+sj://yral-videos/7lb6r-7touy-3rnnc-tihkp-aq33u-kfvwl-hb7ir-ugaie-ngani-xlxdp-6qe/495873ac7b174011b3f9dffaec9c24ef.mp4
+sj://yral-nsfw-videos/7lb6r-7touy-3rnnc-tihkp-aq33u-kfvwl-hb7ir-ugaie-ngani-xlxdp-6qe/495873ac7b174011b3f9dffaec9c24ef.mp4
+```
+
+### Video Availability
+
+- **Immediate**: Videos are available for playback immediately after Step 2 (binary upload) completes
+- **No waiting**: Unlike CF Streams, no processing delay or webhook polling required
+- **Direct streaming**: Videos can be streamed directly from Storj interface
+- **Global CDN**: Storj provides distributed access globally
+
+### Best Practices for Clients
+
+1. **Construct URLs dynamically**: Build download URLs using `publisher_user_id`, `video_id`, and `is_nsfw` flag
+2. **Cache video metadata**: Store video IDs and publisher IDs from IC canister queries
+3. **Handle NSFW properly**: Respect the `is_nsfw` flag when constructing URLs
+4. **Use video tags**: HTML5 `<video>` tag supports direct Storj URLs with streaming
+5. **Progressive download**: Videos support range requests for seeking/progressive playback
