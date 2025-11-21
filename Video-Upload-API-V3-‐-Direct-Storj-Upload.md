@@ -132,7 +132,7 @@ curl -X POST https://yral-upload-video.go-bazzinga.workers.dev/get_upload_url_v3
 
 ### Step 2: Upload Video Binary
 ```bash
-curl -X PUT "{upload_url}" \
+curl -X POST "{upload_url}" \
   -H "Content-Type: video/mp4" \
   --data-binary @video.mp4
 ```
