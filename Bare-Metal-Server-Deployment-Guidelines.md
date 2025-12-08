@@ -17,7 +17,7 @@ Secrets are injected at runtime using environment variables, ensuring that no se
 
 ```sh
 ssh user@your-server-ip
-
+```
 
 ### 2. Configure Secrets in `docker-compose.yml`
 
