@@ -40,6 +40,6 @@ Re-enter secrets only if containers are rebuilt or recreated.
 
 
 ### Notes
-Never store secrets in .env files on the server.
-This same approach can be automated using GitHub Actions CI, where secrets come from GitHub’s encrypted secrets.
+- Never store secrets in .env files on the server.
+- This approach should be configured using CI on every push to main branch.
 
