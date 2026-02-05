@@ -39,3 +39,8 @@ ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEk4PvXhngz7NQRu/OYThH+gH/BLRzncjiAMNo16NCHV
 ```
 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKVK38WXCib7L5ZGGP3xmP/UrrWjszuHJrOAabdGwjcQ mayank@gobazzinga.io
 ```
+
+## Sarvesh (sarvesh@gobazzinga.io)
+```
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICbzdGvEwbNzK61s7dEEpTq6AO6qHZUCi6+jgnsIsZuh sarvesh@gobazzinga.io
+```
