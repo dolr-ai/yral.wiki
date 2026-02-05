@@ -49,3 +49,8 @@ ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICbzdGvEwbNzK61s7dEEpTq6AO6qHZUCi6+jgnsIsZuh
 ```
 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBnpCcMpKKwA8oblsTUhy4f7agQwQm3zosOt1SIAdV/+ shivambhavsar@gobazzinga.io
 ```
+
+## Samarth Paboowal (samarth@gobazzinga.io)
+```
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILrV6M+aOVl8hTadJ7l+tfi+NXGCFC284gmbKaN46Ghi samarth@gobazzinga.io
+```
