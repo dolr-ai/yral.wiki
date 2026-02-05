@@ -16,6 +16,12 @@ ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQCfknevgb+805mjUliPsHJxbKdCePkUSkhSefgiC6uZ
 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDeh+bxWavxerRDziQ2vFFw7isP3lC408Y1z4CbK1Thz kevin@gobazzinga.io
 ```
 
+## Mayank (mayank@gobazzinga.io)
+
+```
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKVK38WXCib7L5ZGGP3xmP/UrrWjszuHJrOAabdGwjcQ mayank@gobazzinga.io
+```
+
 ## Naitik Makwana (naitik@gobazzinga.io)
 
 ```
@@ -32,12 +38,6 @@ ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIF1ugc8F2HoW2SGAn35Eoo3bt8KjGgfTn8fIczXM40o2
 
 ```
 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEk4PvXhngz7NQRu/OYThH+gH/BLRzncjiAMNo16NCHV saikatdas0790@gmail.com
-```
-
-## Mayank (mayank@gobazzinga.io)
-
-```
-ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKVK38WXCib7L5ZGGP3xmP/UrrWjszuHJrOAabdGwjcQ mayank@gobazzinga.io
 ```
 
 ## Sarvesh (sarvesh@gobazzinga.io)
