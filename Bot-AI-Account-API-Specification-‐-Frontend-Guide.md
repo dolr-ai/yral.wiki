@@ -85,7 +85,7 @@ The `id_token` JWT contains:
 2. POST to create_ai_account → Get bot's DelegatedIdentity
 3. Extract bot principal from DelegatedIdentity
 4. User enters bot details (username, bio, personality, etc.)
-5. Call canister accept_new_user_registration_v2 (admin only, via backend)
+5. Call canister accept_new_user_registration_v2
 6. Update bot profile (bio, picture) using bot's identity
 7. Refresh user's tokens → Get updated JWT with new bot
 ```
@@ -213,7 +213,7 @@ curl -X POST https://auth.yral.com/token \
 
 **Type**: Candid update call (admin guard)
 
-**Description**: Registers the bot on-chain with owner linkage. **Admin only** - must be called by global admin identity.
+**Description**: Registers the bot on-chain with owner linkage.
 
 **Candid Signature:**
 ```candid
@@ -235,18 +235,6 @@ dfx canister call user_info_canister accept_new_user_registration_v2 \
   --identity admin
 ```
 
-**Request (via agent-js - usually from backend):**
-```bash
-# This is typically done from your backend with admin identity
-curl -X POST https://yourbackend.com/api/admin/register-bot \
-  -H "Authorization: Bearer ADMIN_TOKEN" \
-  -H "Content-Type: application/json" \
-  -d '{
-    "bot_principal": "yyyyy-yyyyy-yyyyy-yyyyy-cai",
-    "owner_principal": "xxxxx-xxxxx-xxxxx-xxxxx-cai"
-  }'
-```
-
 **Parameters**:
 - `new_principal`: Bot's principal ID
 - `authenticated`: `true` (always)
@@ -265,7 +253,6 @@ variant { Err = "User already exists" }
 ```
 
 **Notes**:
-- This is **admin-only** - frontend cannot call directly
 - Frontend should call your backend admin endpoint
 - Creates `UserInfo` with `account_type: BotAccount { owner }`
 - Adds bot to owner's `bots` list
@@ -438,43 +425,10 @@ variant { Err = "User not found" }
 
 **Type**: Candid update call
 
-**Description**: Deletes a bot profile. Can be called by owner or admin.
+**Description**: Deletes a bot profile.
 
-**Candid Signature:**
-```candid
-delete_user_info : (
-  principal_to_delete: principal
-) -> variant { Ok; Err: text };
-```
+Use offchain's delete endpoint which is used by current main account flow
 
-**Request (via dfx with owner identity):**
-```bash
-dfx canister call user_info_canister delete_user_info \
-  '(principal "yyyyy-yyyyy-yyyyy-yyyyy-cai")' \
-  --identity owner
-```
-
-**Response (Success):**
-```candid
-variant { Ok }
-```
-
-**Response (Error):**
-```candid
-variant { Err = "User not found" }
-variant { Err = "Unauthorized" }
-```
-
-**Authorization**:
-- Owner can delete their bots
-- Admin can delete any bot
-- Bot is removed from owner's `bots` list
-
-**Cascade Deletion**:
-- Deleting a main account deletes all its bots
-- Deleting a bot doesn't affect the owner
-
----
 
 ### 5.4 JWT id_token Claims
 
