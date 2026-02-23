@@ -13,7 +13,7 @@
 | New User D7 Retention* | 1.1% | 1% | Comparable (still stabilizing) |
 | Tournament Registration Rate | 4% (~30 users) | 1% (~50 users) | TRUE users are more intent-driven |
 | Tournament Join Rate | 25% of registered | 10% | TRUE users convert better post-intent |
-| Chatbot Users (% of DAU) | 267 (35%) | 944 (20%) | TRUE cohort far more socially engaged |
+| Chatbot Users (% of DAU) | 267 (35%) | 944 (33%) | TRUE cohort far more socially engaged |
 | Chatbot D1 (New Users) | 15% (~250) | 15% (~700) | Same acquisition behavior |
 | Chatbot D1 (New + Engaged) | 32% (~80) | 31% (~200) | Engagement quality similar |
 
