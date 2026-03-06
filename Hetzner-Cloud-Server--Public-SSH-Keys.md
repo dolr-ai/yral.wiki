@@ -54,3 +54,9 @@ ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICbzdGvEwbNzK61s7dEEpTq6AO6qHZUCi6+jgnsIsZuh
 ```
 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIBnpCcMpKKwA8oblsTUhy4f7agQwQm3zosOt1SIAdV/+ shivambhavsar@gobazzinga.io
 ```
+
+## Sreyas Sreelal (sreyas@gobazzinga.io)
+```
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPxoyD5E9FKjoG+TkB6/sSEUJ3/MBIqDnwsIIhjdfMzH sreyas@gobazzinga.io
+```
+
