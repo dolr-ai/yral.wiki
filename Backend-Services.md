@@ -4,7 +4,7 @@
 |---------|------------|-------|--------|--------|
 | Backend canister | All the ICP canisters are maintained here | Ravi | https://status.yral.com | - |
 | Yral metadata | Mapping of usernames and notification keys are stored here | Ravi | https://status.yral.com | https://apm.yral.com/organizations/sentry/issues/?environment=production&project=6&statsPeriod=7d |
-| Yral AI Chat | The service that serves all chatbots and messages | Joel | https://status.yral.com | https://apm.yral.com/organizations/sentry/issues/?environment=production&project=15&statsPeriod=7d |
+| Yral AI Chat | The service that serves all chatbots and messages | Ravi | https://status.yral.com | https://apm.yral.com/organizations/sentry/issues/?environment=production&project=15&statsPeriod=7d |
 | Yral Storage Service | Deals with storage of videos on Hetzner and Storj | Ravi | https://status.yral.com | https://apm.yral.com/organizations/sentry/issues/?environment=production&project=16&statsPeriod=7d |
 | Yral Auth | Auth service provider | Ravi | https://status.yral.com | https://apm.yral.com/organizations/sentry/issues/?environment=production&project=3&statsPeriod=7d |
 | Marketing analytics server | Was designed to be a central events transmission service; probably we don't need it anymore | - | https://status.yral.com | - |
